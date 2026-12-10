@@ -1,6 +1,6 @@
 # Abdoul
 
-**Ingénieur informatique · Full-stack · Data & IA** — Dakar, Sénégal
+**Ingénieur informatique · Full-stack · Data & IA** Dakar, Sénégal
 
 Fondateur de [MIDEV](https://midevgroup.com), studio de transformation digitale pour les PME.
 
