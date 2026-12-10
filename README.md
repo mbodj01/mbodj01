@@ -2,7 +2,7 @@
 
 **Ingénieur informatique · Full-stack · Data & IA** — Dakar, Sénégal
 
-Conseiller technique chez Orange-Sonatel et fondateur de [MIDEV](https://midevgroup.com), studio de transformation digitale pour les PME.
+Fondateur de [MIDEV](https://midevgroup.com), studio de transformation digitale pour les PME.
 
 ## Stack
 
