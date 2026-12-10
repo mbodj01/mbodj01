@@ -22,7 +22,7 @@ fondateur: MIDEV (Modern Innovation DEV), studio de transformation digitale pour
 passions: [Data Science, IA, Fintech, Transformation digitale, Cybersécurité éthique]
 ```
 
-## 🧭 Mon écosystème
+## Mon écosystème
 
 ```mermaid
 mindmap
@@ -45,7 +45,7 @@ mindmap
       SunuTole
 ```
 
-## 🛠️ Stack technique
+## Stack technique
 
 **Langages**
 
@@ -70,9 +70,9 @@ mindmap
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
-## 🚀 Projets phares
+## Projets phares
 
-### 🤖 Prédiction du churn client (mobile money)
+### Prédiction du churn client (mobile money)
 Pipeline ML complet, modèle **LightGBM** (AUC-ROC ≈ 0,91), explicabilité **SHAP**, API **FastAPI** et interface **React**.
 
 ```mermaid
@@ -84,7 +84,7 @@ flowchart LR
     E --> F[Dashboard React]
 ```
 
-### 🌱 SunuTole — marketplace agricole B2B
+### SunuTole — marketplace agricole B2B
 Une plateforme pour les acheteurs professionnels (distributeurs, restaurants, hôtels, boutiques), en **Laravel / MySQL**.
 
 ```mermaid
@@ -94,7 +94,7 @@ flowchart LR
     P --> L[Traitement et livraison]
 ```
 
-## 📊 Comment je construis
+## Comment je construis
 
 ```mermaid
 flowchart LR
@@ -107,18 +107,10 @@ flowchart LR
     F --> C
 ```
 
-## 📈 Stats GitHub
 
-<div align="center">
+## Me contacter
 
-![Stats](https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
-## 🤝 Me contacter
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TON_PROFIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdoul-hamidou-mbodj-064508236/)
 [![Web](https://img.shields.io/badge/MIDEV-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://midevgroup.com)
 
 <div align="center">
